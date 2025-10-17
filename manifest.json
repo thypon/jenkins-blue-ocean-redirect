@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Jenkins Blue Ocean Redirect",
+  "version": "1.0",
+  "description": "Redirects Blue Ocean restart-stage clicks to classic Jenkins rebuild page",
+  "content_scripts": [
+    {
+      "matches": ["*://*/blue/organizations/jenkins/*/detail/*/*/pipeline*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "permissions": []
+}
